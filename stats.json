@@ -1,5 +1,5 @@
 {
-  "obs_forum_downloads": 18630,
+  "obs_forum_downloads": 18638,
   "latest_version": "v1.3.0",
   "installer_url": "https://github.com/justflood/flood-tuber/releases/download/v1.3.0/FloodTuber-Installer-1.3.0.exe",
   "portable_url": "https://github.com/justflood/flood-tuber/releases/download/v1.3.0/FloodTuber-Portable-v1.3.0.zip",
@@ -37,19 +37,19 @@
         {
           "name": "flood-tuber-1.3.0-x86_64-linux-gnu.deb",
           "size": 13042506,
-          "download_count": 95,
+          "download_count": 96,
           "browser_download_url": "https://github.com/justflood/flood-tuber/releases/download/v1.3.0/flood-tuber-1.3.0-x86_64-linux-gnu.deb"
         },
         {
           "name": "FloodTuber-Installer-1.3.0.exe",
           "size": 15403198,
-          "download_count": 2047,
+          "download_count": 2054,
           "browser_download_url": "https://github.com/justflood/flood-tuber/releases/download/v1.3.0/FloodTuber-Installer-1.3.0.exe"
         },
         {
           "name": "FloodTuber-Portable-v1.3.0.zip",
           "size": 12869058,
-          "download_count": 393,
+          "download_count": 396,
           "browser_download_url": "https://github.com/justflood/flood-tuber/releases/download/v1.3.0/FloodTuber-Portable-v1.3.0.zip"
         }
       ],
@@ -94,7 +94,7 @@
         {
           "name": "FloodTuber-Installer-1.3.0.exe",
           "size": 15403193,
-          "download_count": 28,
+          "download_count": 29,
           "browser_download_url": "https://github.com/justflood/flood-tuber/releases/download/v1.3.0-beta1/FloodTuber-Installer-1.3.0.exe"
         },
         {
@@ -148,7 +148,7 @@
         {
           "name": "FloodTuber-Installer-1.1.0.exe",
           "size": 15260638,
-          "download_count": 8343,
+          "download_count": 8345,
           "browser_download_url": "https://github.com/justflood/flood-tuber/releases/download/v1.1.0/FloodTuber-Installer-1.1.0.exe"
         },
         {
@@ -229,7 +229,7 @@
         {
           "name": "FloodTuber-Installer-0.1.0.exe",
           "size": 15153670,
-          "download_count": 129,
+          "download_count": 130,
           "browser_download_url": "https://github.com/justflood/flood-tuber/releases/download/v0.1.0/FloodTuber-Installer-0.1.0.exe"
         },
         {
@@ -246,5 +246,5 @@
       "source_url": ""
     }
   ],
-  "last_updated": "2026-12-06T19:25:21Z"
+  "last_updated": "2026-12-07T01:20:40Z"
 }
